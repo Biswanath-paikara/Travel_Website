@@ -1,0 +1,165 @@
+/* Universal Styling */
+* {
+  font-family: 'Poppins', sans-serif;
+}
+
+html {
+  scroll-padding-top: 56px;
+}
+
+/* Common background color for Sections */
+#heroSection,
+#serviceSection,
+#destinationSection,
+#experienceSection,
+#gallerySection,
+#ctaSection {
+  background-color: #fadadf;
+}
+
+/* Custom Color for Section's heading */
+#customHeading {
+  color: #6449fa;
+}
+
+/* Navbar Section Custom Styling */
+nav {
+  background-color: pink;
+}
+
+nav #customBgCol {
+  background-color: #6449fa;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  color: black;
+  display: inline-block;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%) scaleX(0);
+  transform-origin: center;
+  width: 70%;
+  height: 2px;
+  background-color: #6449fa;
+  transition: transform 0.3s ease;
+}
+
+.nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* Hero Section Custom Styling */
+#heroSection #heroFontCol {
+  color: #ff6868;
+  background-color: #fccacc;
+}
+
+
+/* Service Section Custom Styling */
+#serviceSection .card {
+  background-color: rgb(249, 223, 224);
+  border: none;
+  outline: none;
+  border-radius: 15px;
+}
+
+
+/* Destination Section Custom Styling */
+#destinationSection .card button {
+  color: #ff6868;
+  background-color: #fccacc;
+}
+
+#destinationSection .card {
+  background-color: #fadadf;
+  border: none;
+}
+
+.imgZoom {
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.imgZoom img {
+  transition: transform 0.4s ease;
+}
+
+.imgZoom:hover img {
+  transform: scale(1.1);
+}
+
+.card-body button {
+  background-color: #f5d3d5;
+  border: none;
+}
+
+.card-body button i {
+  color: yellow;
+}
+
+
+.priceTag {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background-color: white;
+  color: #6449fa;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  z-index: 10;
+}
+
+#DestinationBtn {
+  background-color: #6449fa;
+}
+
+
+/* Photo Gallery Section Custom Styling */
+#gallerySection img {
+  object-fit: cover;
+}
+
+
+/* CTA Section Custom Styling */
+#ctaSection .center {
+  background: url('../assets/images/cta-bg.jpg');
+  width: 100%;
+
+}
+
+#ctaSection h2 img {
+  height: 2rem;
+}
+
+/* Footer Section Custom Styling */
+#footerSection {
+  background-color: #ffe5e6;
+}
+
+#footerSection a {
+  text-decoration: none;
+  color: black;
+  opacity: 0.75;
+}
+
+#footerSection div ul li a:hover {
+  color: black;
+  opacity: 0.95;
+}
+
+#socialLink a {
+  color: #6449fa;
+}
+
+#getInTouch a i {
+  color: #6449fa;
+}
